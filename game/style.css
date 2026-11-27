@@ -1,0 +1,30 @@
+/* Skycrest Ridge — page chrome. One job: centre the 1280x720 game canvas and
+   scale it to the window without ever asking the network for anything. */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  height: 100%;
+  background: #0b1020;
+  overflow: hidden;
+}
+
+#stage {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100vw;
+  height: 100vh;
+}
+
+#game {
+  width: min(100vw, calc(100vh * 16 / 9));
+  height: min(100vh, calc(100vw * 9 / 16));
+  display: block;
+  background: #1c2a52;
+  cursor: crosshair;
+}
